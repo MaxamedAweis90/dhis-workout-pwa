@@ -10,7 +10,6 @@ const envSchema = z.object({
   PORT: z.coerce.number().int().positive().default(5000),
   MONGODB_URI: z.string().min(1, 'MONGODB_URI is required'),
   JWT_SECRET: z.string().min(1, 'JWT_SECRET is required'),
-  JWT_EXPIRES_IN: z.string().min(1).default('7d'),
   CLIENT_URL: z.string().url().default('http://localhost:5173'),
   EXERCISE_API_BASE_URL: z.string().url().default('https://wger.de/api/v2'),
 });

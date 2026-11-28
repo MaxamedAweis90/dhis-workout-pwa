@@ -9,7 +9,9 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "seed": "tsx src/seeds/seed.ts",
+    "test": "tsx src/tests/api.verification.test.ts"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
